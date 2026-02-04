@@ -1,0 +1,5 @@
+{
+  "name": "Arabic Patient Dashboard",
+  "description": "A mobile-first, dark-themed dashboard for patient monitoring and education in Arabic, featuring course progress, statistics, and appointment scheduling.",
+  "requestFramePermissions": []
+}
