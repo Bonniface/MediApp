@@ -1,4 +1,4 @@
-# Arabic Patient Dashboard
+#   Dashboard
 
 A mobile-first, dark-themed dashboard designed for patient monitoring and education. This application features full bilingual support (Arabic/English) with automatic RTL/LTR layout switching, course progress tracking, and appointment management.
 
